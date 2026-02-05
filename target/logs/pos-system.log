@@ -1,0 +1,53 @@
+2026-02-05 14:28:12 [background-preinit] INFO  o.h.validator.internal.util.Version - HV000001: Hibernate Validator 8.0.1.Final
+2026-02-05 14:28:12 [main] INFO  c.example.pos.PosSystemApplication - Starting PosSystemApplication v1.0.0 using Java 24.0.1 with PID 38948 (C:\Users\Dell\Documents\Workspace 2\store-management-system\target\pos-system-1.0.0.jar started by Dell in C:\Users\Dell\Documents\Workspace 2\store-management-system\target)
+2026-02-05 14:28:12 [main] DEBUG c.example.pos.PosSystemApplication - Running with Spring Boot v3.2.0, Spring v6.1.1
+2026-02-05 14:28:12 [main] INFO  c.example.pos.PosSystemApplication - No active profile set, falling back to 1 default profile: "default"
+2026-02-05 14:28:13 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-02-05 14:28:13 [main] INFO  o.s.d.r.c.RepositoryConfigurationDelegate - Finished Spring Data repository scanning in 84 ms. Found 10 JPA repository interfaces.
+2026-02-05 14:28:13 [main] INFO  o.h.jpa.internal.util.LogHelper - HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-02-05 14:28:13 [main] INFO  org.hibernate.Version - HHH000412: Hibernate ORM core version 6.3.1.Final
+2026-02-05 14:28:13 [main] INFO  o.h.c.i.RegionFactoryInitiator - HHH000026: Second-level cache disabled
+2026-02-05 14:28:14 [main] INFO  o.s.o.j.p.SpringPersistenceUnitInfo - No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-02-05 14:28:15 [main] INFO  o.h.e.t.j.p.i.JtaPlatformInitiator - HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-02-05 14:28:15 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Starting...
+2026-02-05 14:28:15 [main] INFO  com.zaxxer.hikari.pool.HikariPool - HikariPool-1 - Added connection org.sqlite.jdbc4.JDBC4Connection@103478b8
+2026-02-05 14:28:15 [main] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Start completed.
+2026-02-05 14:28:16 [main] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-02-05 14:28:16 [main] INFO  c.e.pos.config.DatabaseLockCleaner - Database lock cleanup completed
+2026-02-05 14:28:16 [main] INFO  o.s.d.j.r.query.QueryEnhancerFactory - Hibernate is in classpath; If applicable, HQL parser will be used.
+2026-02-05 14:28:17 [main] INFO  c.example.pos.PosSystemApplication - Started PosSystemApplication in 5.133 seconds (process running for 5.547)
+2026-02-05 14:28:17 [main] INFO  c.e.pos.config.DatabaseInitializer - Initializing database with default data
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - Creating privilege: ITEM_REGISTER
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - Creating privilege: ITEM_RESTOCK
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - Creating privilege: PROCESS_SALE
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - Creating privilege: MANAGE_USERS
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - Creating OWNER role
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - OWNER role created
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - Creating CASHIER role
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - CASHIER role created
+2026-02-05 14:28:18 [main] INFO  c.e.pos.config.DatabaseInitializer - Database initialization completed
+2026-02-05 14:28:18 [AWT-EventQueue-0] DEBUG c.e.pos.service.ConfigurationService - Setup completed status: false
+2026-02-05 14:28:18 [AWT-EventQueue-0] INFO  c.example.pos.PosSystemApplication - Store not initialized, showing initialization dialog
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  c.e.pos.service.ConfigurationService - Initializing store with name: Hibret
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  c.e.pos.service.ConfigurationService - Store initialized successfully with ID: 1
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  c.e.pos.ui.StoreInitializationDialog - Store initialized: Hibret
+2026-02-05 14:28:29 [AWT-EventQueue-0] DEBUG com.example.pos.service.UserService - Fetching all users
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  c.example.pos.PosSystemApplication - No users found, creating default admin user
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  com.example.pos.service.UserService - Creating user without auth check: admin
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  com.example.pos.service.UserService - User created with ID: 1
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  c.example.pos.PosSystemApplication - Default admin user created
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  com.example.pos.service.UserService - Authenticating user: admin
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  com.example.pos.service.UserService - User authenticated successfully: admin
+2026-02-05 14:28:29 [AWT-EventQueue-0] INFO  c.example.pos.PosSystemApplication - Auto-logged in as admin
+2026-02-05 14:28:30 [AWT-EventQueue-0] INFO  c.e.pos.ui.MainApplicationFrame - Initializing main application frame
+2026-02-05 14:28:30 [AWT-EventQueue-0] DEBUG c.e.pos.service.ConfigurationService - Fetching store configuration
+2026-02-05 14:28:30 [AWT-EventQueue-0] DEBUG com.example.pos.service.ItemService - Fetching all items
+2026-02-05 14:28:31 [AWT-EventQueue-0] DEBUG com.example.pos.service.ItemService - Fetching all items
+2026-02-05 14:28:32 [AWT-EventQueue-0] INFO  c.e.pos.ui.MainApplicationFrame - Main application frame initialized
+2026-02-05 14:28:32 [AWT-EventQueue-0] INFO  c.example.pos.PosSystemApplication - POS System Application started successfully
+2026-02-05 14:28:34 [AWT-EventQueue-0] INFO  c.e.pos.ui.MainApplicationFrame - Opening item registration dialog
+2026-02-05 14:28:34 [AWT-EventQueue-0] DEBUG c.e.pos.service.CategoryService - Fetching all top-level categories
+2026-02-05 14:28:39 [Thread-0] INFO  c.example.pos.PosSystemApplication - Shutting down POS System Application
+2026-02-05 14:28:39 [SpringApplicationShutdownHook] INFO  o.s.o.j.LocalContainerEntityManagerFactoryBean - Closing JPA EntityManagerFactory for persistence unit 'default'
+2026-02-05 14:28:39 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown initiated...
+2026-02-05 14:28:39 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource - HikariPool-1 - Shutdown completed.

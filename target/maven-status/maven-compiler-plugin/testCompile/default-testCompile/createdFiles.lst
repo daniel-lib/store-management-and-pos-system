@@ -1,0 +1,13 @@
+com\example\pos\service\UserServiceTest.class
+com\example\pos\property\StockBatchAvailabilityPropertyTest$Batch.class
+com\example\pos\property\StockBatchAvailabilityPropertyTest.class
+com\example\pos\service\ItemServiceTest.class
+com\example\pos\integration\EndToEndIntegrationTest.class
+com\example\pos\service\StockServiceTest.class
+com\example\pos\property\CartDeduplicationPropertyTest$CartRow.class
+com\example\pos\property\UniqueBatchIdentifierPropertyTest.class
+com\example\pos\property\InventoryConsistencyPropertyTest.class
+com\example\pos\property\SaleRecordIntegrityPropertyTest.class
+com\example\pos\property\SaleRecordIntegrityPropertyTest$SaleItem.class
+com\example\pos\property\PasswordSecurityPropertyTest.class
+com\example\pos\property\CartDeduplicationPropertyTest.class

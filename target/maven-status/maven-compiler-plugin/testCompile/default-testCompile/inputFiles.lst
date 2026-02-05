@@ -1,0 +1,10 @@
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\service\UserServiceTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\property\CartDeduplicationPropertyTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\property\UniqueBatchIdentifierPropertyTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\property\InventoryConsistencyPropertyTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\service\StockServiceTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\integration\EndToEndIntegrationTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\service\ItemServiceTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\property\SaleRecordIntegrityPropertyTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\property\PasswordSecurityPropertyTest.java
+C:\Users\Dell\Documents\Workspace 2\store-management-system\src\test\java\com\example\pos\property\StockBatchAvailabilityPropertyTest.java
